@@ -1,16 +1,18 @@
 {
   "name": "saucedemo-playwright-ts",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
+  "description": "End-to-end tests for the SauceDemo online shop, built with Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/alxsht/saucedemo-playwright-ts.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/alxsht/saucedemo-playwright-ts/issues"
@@ -18,6 +20,8 @@
   "homepage": "https://github.com/alxsht/saucedemo-playwright-ts#readme",
   "devDependencies": {
     "@playwright/test": "^1.66.1",
-    "@types/node": "^26.6.12"
-  }
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "private": true
 }
